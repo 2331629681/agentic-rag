@@ -1,0 +1,5 @@
+# RAGAS 单独环境：ragas 0.4.3 会把 openai 降到 1.x、huggingface-hub 升到 2.x，与主环境冲突
+ragas==0.4.3
+langchain-openai==1.1.9
+langchain-community==0.4.1
+python-dotenv==1.1.1
